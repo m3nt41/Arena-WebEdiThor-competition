@@ -2,6 +2,27 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { director, highlights, rotation, interruptKey } from '../public/director.mjs';
 import { describe } from '../lib/build.mjs';
+import { reportKey } from '../public/studio.mjs';
+
+test('Construcción y spotlight se actualizan al editar la temática sin eventos', () => {
+  for (const scene of ['build', '01']) {
+    const state = { events: [] };
+    const initial = reportKey(scene, state);
+    state.themeVersion = 1;
+    const edited = reportKey(scene, state);
+    assert.notEqual(edited, initial);
+    state.themeVersion++;
+    assert.notEqual(reportKey(scene, state), edited);
+  }
+});
+
+test('Las métricas admiten árbol directo y documento en ambas direcciones', () => {
+  const page = {id:'root', type:'page', children:[{id:'a', type:'section', children:null}]};
+  const wrapped = {app:'editor-landings', version:1, page};
+  assert.deepEqual(describe(page), describe(wrapped));
+  assert.deepEqual(describe(page, wrapped).delta, {added:0,removed:0,changed:0});
+  assert.deepEqual(describe(wrapped, page), describe(page, wrapped));
+});
 
 test('DEMO · cuenta atrás, ráfaga, corte manual y replay', t => {
   t.mock.timers.enable({ apis: ['setTimeout'] });

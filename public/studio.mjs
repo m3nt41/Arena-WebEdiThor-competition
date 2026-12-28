@@ -1,5 +1,10 @@
 import { CRITERIA } from './model.mjs';
 
+export function reportKey(scene, state) {
+  // Editing a theme in the intro doesn't add a competition event.
+  return `${scene}-${state.events.length}-${state.themeVersion ?? 0}`;
+}
+
 export function jury() {
   return `<div class="jury">
     <svg role="img" aria-label="Tres siluetas con cerebros azules iluminados en la mesa de M3NT41" viewBox="0 0 1200 400">

@@ -1,13 +1,12 @@
 # WebEdiThor ARENA 2.0
 
-Esto es un pequeño flujo divertido y visual para probar las funcionalidades de [WebEdiThor](https://webedithor.m3nt41.com) y ver las capacidades de
-diferentes agentes de Codex usando el editor desde su función de la [CLI](https://github.com/m3nt41/webedithor/blob/main/cli/README.md#webedithor-cli)
+¿Qué pasa cuando tres agentes de Codex reciben el mismo encargo y cada uno diseña una landing con un estilo diferente?
 
+Creé la Arena para probar [WebEdiThor](https://webedithor.m3nt41.com) de una forma visual y divertida. Puedes seguir cómo evoluciona cada diseño, comparar las tres propuestas y ver cuál se lleva el primer puesto. La Arena usa la [CLI de WebEdiThor](https://github.com/m3nt41/webedithor/blob/main/cli/README.md#webedithor-cli) para validar y exportar cada versión.
 
+[Repositorio principal de WebEdiThor en GitHub](https://github.com/m3nt41/webedithor)
 
-
-
-Retransmisión local 16:9 para OBS. Requiere Node.js 20.19 o superior, sin instalación de paquetes.
+La retransmisión funciona en local, en formato 16:9 para OBS. Solo necesitas Node.js 20.19 o superior para ver la DEMO, sin instalar paquetes adicionales.
 
 ## Elegir entre competición y DEMO
 

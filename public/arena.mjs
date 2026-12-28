@@ -1,5 +1,5 @@
 import { AGENTS, CRITERIA, DESKTOP, ACTIVE } from './model.mjs';
-import { jury, blueprint } from './studio.mjs';
+import { jury, blueprint, reportKey } from './studio.mjs';
 import { director, highlights, onAir, interruptKey } from './director.mjs';
 
 const $ = selector => document.querySelector(selector);
@@ -257,11 +257,12 @@ function layout() {
     <span>${scene==='arena' ? state.agents.filter(a=>ACTIVE.includes(a.status)).length+' ACTIVOS / 3' :
       scene==='judge' ? 'M3NT41 / CRITERIOS DE EVALUACIÓN · 100 PTS' : 'VOLT / DESIGN BATTLE'} ${scene==='judge' ? '' : ' // '+(mobile?'390 PX':'1440 PX')}</span>`;
   $('#ticker').textContent = last ? hour(last.at)+'   /   '+(names[last.agent]?.name || last.type)+'   /   '+last.message : 'VOLT   /   CREATIVE DIGITAL STUDIO';
-  const markup = report();
-  details.hidden = !markup;
-  if (markup && details.dataset.key !== scene+'-'+state.events.length) {
+  const key = reportKey(scene, state);
+  if (details.dataset.key !== key) {
+    const markup = report();
+    details.hidden = !markup;
     details.innerHTML = markup;
-    details.dataset.key = scene+'-'+state.events.length;
+    details.dataset.key = key;
   }
   for (const a of state.agents) {
     const card = panels[a.id];

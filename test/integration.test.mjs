@@ -76,7 +76,8 @@ test('DEMO integra la señal, las revisiones de WebEdiThor y el podio', async (t
   await command('publish', { id: '01' }, 422);
   assert.equal((await state()).agents[0].revision, null);
 
-  await Promise.all(ids.map(async (id) => writePage(id, await demoPage(id))));
+  const pages = await Promise.all(ids.map(demoPage));
+  await Promise.all(ids.map((id, i) => writePage(id, id === '02' ? pages[i].page : pages[i])));
   const published = await Promise.all(ids.map((id) => command('publish', { id, partial: id === '01' })));
   for (const [index, { result }] of published.entries()) {
     assert.equal(result.version, 1);
@@ -111,11 +112,13 @@ test('DEMO integra la señal, las revisiones de WebEdiThor y el podio', async (t
   assert.equal((await state()).agents[1].revision.run, published[1].result.run);
   await command('finish', { id: '02' }, 409);
 
-  const revised = await demoPage('02');
+  const revised = structuredClone(pages[1]);
   revised.page.children[0].name = 'Revisión DEMO';
   await writePage('02', revised);
   const updated = await command('publish', { id: '02' });
-  assert.ok(updated.result.build.delta.changed > 0);
+  assert.deepEqual(updated.result.build.delta, { added: 0, removed: 0, changed: 1 });
+  assert.equal(updated.result.build.count, published[1].result.build.count);
+  assert.equal(updated.result.build.structure[0], 'Revisión DEMO');
   await writePage('02', brokenLink);
   await command('finish', { id: '02' }, 409);
   await writePage('02', revised);
