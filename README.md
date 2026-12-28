@@ -1,5 +1,7 @@
 # WebEdiThor ARENA 2.0
 
+**Inicio** · [▶ Rondas en YouTube](RONDAS.md)
+
 ¿Qué pasa cuando tres agentes de Codex reciben el mismo encargo y cada uno diseña una landing con un estilo diferente?
 
 Creé la Arena para probar [WebEdiThor](https://webedithor.m3nt41.com) de una forma visual y divertida. Puedes seguir cómo evoluciona cada diseño, comparar las tres propuestas y ver cuál se lleva el primer puesto. La Arena usa la [CLI de WebEdiThor](https://github.com/m3nt41/webedithor/blob/main/cli/README.md#webedithor-cli) para validar y exportar cada versión.
@@ -83,12 +85,18 @@ Son pasos separados del coordinador. Publica solo cuando el competidor avise. El
 
 El recuento excluye la raíz page. Las diferencias (+ altas, − bajas, Δ cambios) comparan por ID con la anterior exportación válida. Se consideran cambios de propiedades, padre u orden, incluida la configuración de la página. Conserva IDs estables entre hitos. La estructura muestra el primer nivel en orden. Los informes originales quedan en la carpeta runs. El servidor añade un interruptor de pausa CSS solo a la respuesta de previsualización aislada. Los HTML guardados y la [CLI fijada](https://github.com/m3nt41/webedithor/tree/83a0342b760265aeb98bc9550393f856add7c3d4) se mantienen intactos. La distribución incluye los módulos necesarios para la Arena, la [licencia de WebEdiThor](vendor/webedithor/LICENSE) y la [licencia de Instrument Serif](vendor/webedithor/src/fuentes/OFL.txt). La interfaz completa del editor y sus funciones de generación por lotes quedan fuera.
 
+## Publicar una ronda en YouTube
+
+Una vez subido el vídeo, edita [videos.txt](videos.txt) y pega su URL después del `=` de la ronda. Para la siguiente ronda también puedes pegar solo el enlace en una línea nueva al final. Las líneas numeradas vacías reservan el número y quedan ocultas en la galería.
+
+Al guardar en `main`, GitHub Actions actualiza [Rondas en YouTube](RONDAS.md) con las miniaturas enlazadas, de la ronda más reciente a la más antigua. El archivo de enlaces es público. Para comprobar la galería en local ejecuta `node scripts/gallery.mjs`.
+
 ## Archivo y pruebas
 
 Si conservas sus datos locales, las rondas anteriores siguen disponibles con `node server.mjs 001` en [4177](http://127.0.0.1:4177) y `node server.mjs 002` en [4178](http://127.0.0.1:4178). Las versiones antiguas sin metadatos no muestran métricas de construcción. Cuando falta el registro del modelo se indica expresamente.
 
 ```powershell
-node --test test/control.test.mjs test/director.test.mjs test/integration.test.mjs test/rehearsal.test.mjs
+node --test test/control.test.mjs test/director.test.mjs test/gallery.test.mjs test/integration.test.mjs test/rehearsal.test.mjs
 ```
 
 Las pruebas DEMO usan eventos simulados y una competición temporal con la CLI local. No necesitan agentes ni modifican resultados reales.

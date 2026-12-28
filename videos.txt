@@ -1,0 +1,6 @@
+# Pega el enlace de YouTube después del signo = y guarda en main.
+# Para nuevas rondas puedes añadir solo la URL en otra línea.
+# Este archivo es público. Usa únicamente enlaces que quieras compartir.
+001 =
+002 =
+003 =

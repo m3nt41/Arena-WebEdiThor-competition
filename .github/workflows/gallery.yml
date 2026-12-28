@@ -1,0 +1,40 @@
+name: Galería de rondas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - videos.txt
+      - scripts/gallery.mjs
+      - test/gallery.test.mjs
+      - .github/workflows/gallery.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gallery-main
+  cancel-in-progress: false
+
+jobs:
+  gallery:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Comprobar y generar las miniaturas
+        run: |
+          node --test test/gallery.test.mjs
+          node scripts/gallery.mjs
+      - name: Publicar solo si cambia la galería
+        run: |
+          git add -- RONDAS.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Actualiza la galería de rondas de YouTube' -- RONDAS.md
+          git push origin HEAD:main
