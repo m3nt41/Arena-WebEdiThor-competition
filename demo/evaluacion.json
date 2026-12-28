@@ -1,0 +1,34 @@
+{
+  "reviews": {
+    "01": {
+      "verdict": "La gráfica orbital y los rótulos de consola le dan a VOLT una identidad cyberpunk reconocible. Los contrastes hacen fácil encontrar la acción principal, incluso dentro de una portada muy expresiva.",
+      "scores": {
+        "visual": { "points": 28, "note": "La cuadrícula, el cian y el lima se mantienen desde la portada hasta el contacto. En móvil, las tarjetas dejan mucho espacio entre sus rótulos y el contenido." },
+        "creativity": { "points": 22, "note": "La ilustración orbital propia funciona como una pieza de instrumentación y los rótulos prolongan esa idea. Los servicios se presentan en una cuadrícula convencional." },
+        "usability": { "points": 18, "note": "Verifiqué ambos CTA con Enter y el ancho a 1440 y 390 px. En móvil, el titular se reparte en cinco líneas y retrasa la llegada al contenido siguiente." },
+        "compatibility": { "points": 15, "note": "El JSON pasó check --strict y audit sin errores ni avisos. El HTML conservó las anclas, la ilustración embebida y los estilos de escritorio y móvil." },
+        "performance": { "points": 9, "note": "HTML exportado de 41 175 bytes. La ilustración se cargó correctamente y Chrome no registró solicitudes HTTP durante la prueba local." }
+      }
+    },
+    "02": {
+      "verdict": "Ofrece el recorrido comercial más directo. La V lima da una firma clara a VOLT, mientras el espacio y las divisiones discretas hacen que servicios, proceso y contacto se lean con facilidad.",
+      "scores": {
+        "visual": { "points": 29, "note": "La tipografía ligera y la paleta marfil dan carácter a la portada. Las filas separadas por líneas finas conservan una jerarquía consistente en toda la landing." },
+        "creativity": { "points": 21, "note": "El monograma V se reconoce desde la portada y el acento lima reaparece en el contacto. La estructura del proceso usa un patrón editorial familiar." },
+        "usability": { "points": 19, "note": "Ambos CTA funcionan con Enter, el texto y las acciones preceden al gráfico en móvil y la página cabe a 1440 y 390 px. El proceso se descubre al recorrer la página." },
+        "compatibility": { "points": 15, "note": "El JSON pasó check --strict y audit sin errores ni avisos. El exportador mantuvo el monograma, el contenido del briefing y los destinos de los enlaces." },
+        "performance": { "points": 10, "note": "HTML exportado de 36 590 bytes, el más ligero de la ronda. Chrome no registró solicitudes HTTP durante la prueba local." }
+      }
+    },
+    "03": {
+      "verdict": "La escultura de cromo, el logotipo y las piezas de cada servicio forman un lenguaje visual propio. La propuesta mantiene claros los CTA y convierte el movimiento de la portada en parte de la experiencia.",
+      "scores": {
+        "visual": { "points": 30, "note": "La composición rosa de la portada, las formas cromadas y el contraste de Proceso crean una identidad coherente. Cada sección tiene un ritmo distinto sin perder continuidad." },
+        "creativity": { "points": 25, "note": "Las esculturas originales conectan portada, servicios y proceso. La pieza principal responde al puntero con una inclinación que comprobé en Chrome." },
+        "usability": { "points": 19, "note": "El menú enlaza las tres secciones y ambos CTA funcionan con Enter a 1440 y 390 px. En móvil, la pieza de portada aparece antes de la entradilla y de las acciones." },
+        "compatibility": { "points": 15, "note": "El JSON pasó check --strict y audit sin errores ni avisos. El exportador conservó los recursos embebidos, las anclas y el efecto nativo de inclinación." },
+        "performance": { "points": 8, "note": "HTML exportado de 293 324 bytes, el más pesado de la ronda. Cargaron las siete imágenes embebidas. Chrome no registró solicitudes HTTP durante la prueba local." }
+      }
+    }
+  }
+}

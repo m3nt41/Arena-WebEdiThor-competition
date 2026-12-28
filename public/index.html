@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebEdiThor ARENA</title>
+<link rel="icon" href="/bolt.svg">
+<link rel="stylesheet" href="/arena.css">
+<script type="module" src="/arena.mjs"></script>
+</head>
+<body>
+<main id="stage">
+  <header>
+    <div class="brand"><img src="/bolt.svg" alt="">WebEdiThor <b>ARENA</b></div>
+    <span id="demo" hidden>DEMO</span>
+    <button id="again" hidden>↻ REPETIR DEMO</button>
+    <div class="round">RONDA <strong id="round"></strong></div>
+    <span id="status">CONECTANDO</span>
+    <time id="clock">00:00:00</time>
+  </header>
+  <section id="scene">
+    <div id="poster">
+      <img src="/titan.svg" alt="" class="titan">
+      <div class="pitch">
+        <label>VOLT &nbsp; / &nbsp; CREATIVE DIGITAL STUDIO</label>
+        <h1>DESIGN<br><em>BATTLE</em></h1>
+        <div class="launch">
+          <button id="start">START BATTLE <span>⟶</span></button>
+          <span id="note"></span>
+        </div>
+      </div>
+    </div>
+    <div id="headline"></div>
+    <div id="field"></div>
+    <aside id="details"></aside>
+    <div id="ticker"></div>
+  </section>
+  <nav aria-label="Controles de retransmisión"></nav>
+  <div id="cut" hidden></div>
+  <div id="overlay" hidden role="status"></div>
+</main>
+<dialog id="editor">
+  <form>
+    <label id="editing"></label>
+    <h2>Temática</h2>
+    <label>Nombre <input name="theme" maxlength="16" required></label>
+    <label>Color <input type="color" name="color"></label>
+    <label>Dirección visual <textarea name="detail" maxlength="150" required></textarea></label>
+    <p role="alert"></p>
+    <footer><button type="button" id="reset">Original</button><button type="button" id="cancel">Cancelar</button><button>Guardar</button></footer>
+  </form>
+</dialog>
+</body>
+</html>

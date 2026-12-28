@@ -1,0 +1,43 @@
+{
+  "name": "editor-landings",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/renombrar-build.mjs",
+    "build:demo": "vite build --mode demo && node tools/renombrar-build.mjs",
+    "preview": "vite preview",
+    "gen:lenis": "node tools/gen-lenis.mjs",
+    "gen:fuentes": "node tools/gen-fuentes.mjs",
+    "gen:plantillas": "node tools/gen-plantillas.mjs",
+    "gen:funciones": "node tools/gen-funciones.mjs",
+    "test:firefox": "node tools/test-firefox.mjs",
+    "test:todo": "node tools/test-todo.mjs",
+    "test:cambios": "node tools/test-cambios.mjs",
+    "test:selenium": "node --test --test-reporter=spec tests/selenium.test.mjs",
+    "test:vistaprevia": "node tests/vista-previa.mjs",
+    "test:persistencia": "npm run build && node tests/inspector-persistencia.mjs",
+    "test:fondo": "npm run build && node tests/fondo.mjs",
+    "test:sidebar": "npm run build && node tests/sidebar-pestanas.mjs",
+    "test:iconos": "npm run build && node tests/iconos.mjs",
+    "test:tema": "node tests/tema.mjs",
+    "test:seo": "npm run build && node tests/seo-pagina.mjs",
+    "test:plan-ia": "node tests/plan-ia.mjs && npm run build && node tests/plan-ia-ui.mjs",
+    "gen:guia-ia": "node tools/gen-guia-ia.mjs",
+    "gen:referencia": "node tools/gen-referencia.mjs",
+    "test:menu": "npm run build && node tests/menu-movil.mjs && node tests/menu-scroll.mjs",
+    "test:inspector": "node tests/controles.mjs && node tests/inspector.mjs"
+  },
+  "dependencies": {
+    "lenis": "^1.3.27",
+    "motion": "^14.13.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "selenium-webdriver": "^4.51.0",
+    "vite": "^8.3.8",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

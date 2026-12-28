@@ -1,0 +1,1602 @@
+{
+  "app": "editor-landings",
+  "version": 1,
+  "page": {
+    "id": "volt-page",
+    "type": "page",
+    "name": "VOLT",
+    "content": {
+      "title": "VOLT — Diseño digital con energía propia",
+      "lang": "es",
+      "description": "VOLT diseña y construye experiencias digitales: identidad e interfaces, desarrollo web e interacciones para poner en marcha tu proyecto.",
+      "smoothScroll": true,
+      "estilo": "editorial"
+    },
+    "styles": {
+      "base": {
+        "fontFamily": "\"Arial Narrow\", \"Segoe UI\", Arial, sans-serif",
+        "background": "#070b14",
+        "color": "#f3f8f7"
+      },
+      "mobile": {}
+    },
+    "animation": null,
+    "children": [
+      {
+        "id": "nav",
+        "type": "section",
+        "name": "nav",
+        "content": {},
+        "styles": {
+          "base": {
+            "display": "flex",
+            "alignItems": "center",
+            "justifyContent": "space-between",
+            "gap": "20px",
+            "padding": "20px 5%",
+            "background": "#070b14",
+            "borderBottom": "1px solid #36515e"
+          },
+          "mobile": {
+            "padding": "16px 5%",
+            "flexWrap": "wrap"
+          }
+        },
+        "animation": null,
+        "children": [
+          {
+            "id": "brand",
+            "type": "text",
+            "name": "brand",
+            "content": {
+              "text": "VOLT — Creative Digital Studio"
+            },
+            "styles": {
+              "base": {
+                "fontFamily": "Consolas, \"Courier New\", monospace",
+                "fontWeight": "700",
+                "fontSize": "15px",
+                "letterSpacing": "0.08em",
+                "color": "#f3f8f7",
+                "margin": "0"
+              },
+              "mobile": {
+                "fontSize": "12px"
+              }
+            },
+            "animation": null,
+            "children": []
+          },
+          {
+            "id": "nav-links",
+            "type": "container",
+            "name": "nav-links",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "flex",
+                "alignItems": "center",
+                "gap": "26px"
+              },
+              "mobile": {
+                "gap": "16px"
+              }
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "nav-services",
+                "type": "button",
+                "name": "nav-services",
+                "content": {
+                  "text": "Servicios",
+                  "href": "#servicios"
+                },
+                "styles": {
+                  "base": {
+                    "fontFamily": "Consolas, \"Courier New\", monospace",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "color": "#58e8ef",
+                    "textDecoration": "none",
+                    "padding": "10px 0"
+                  },
+                  "mobile": {
+                    "fontSize": "12px"
+                  }
+                },
+                "animation": {
+                  "hover": {
+                    "effect": "tint",
+                    "color": "#58e8ef"
+                  },
+                  "focus": {
+                    "effect": "ring",
+                    "color": "#d8ff49"
+                  }
+                },
+                "children": []
+              },
+              {
+                "id": "nav-contact",
+                "type": "button",
+                "name": "nav-contact",
+                "content": {
+                  "text": "Contacto ↗",
+                  "href": "#contacto"
+                },
+                "styles": {
+                  "base": {
+                    "fontFamily": "Consolas, \"Courier New\", monospace",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "color": "#d8ff49",
+                    "textDecoration": "none",
+                    "padding": "10px 0"
+                  },
+                  "mobile": {
+                    "fontSize": "12px"
+                  }
+                },
+                "animation": {
+                  "hover": {
+                    "effect": "tint",
+                    "color": "#58e8ef"
+                  },
+                  "focus": {
+                    "effect": "ring",
+                    "color": "#d8ff49"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hero",
+        "type": "section",
+        "name": "hero",
+        "content": {},
+        "styles": {
+          "base": {
+            "display": "grid",
+            "gridTemplateColumns": "minmax(0, 1.06fr) minmax(0, .94fr)",
+            "gap": "0",
+            "minHeight": "690px",
+            "background": "#070b14"
+          },
+          "mobile": {
+            "gridTemplateColumns": "1fr",
+            "minHeight": "0"
+          }
+        },
+        "animation": null,
+        "children": [
+          {
+            "id": "hero-copy",
+            "type": "container",
+            "name": "hero-copy",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "center",
+                "alignItems": "flex-start",
+                "gap": "28px",
+                "padding": "80px 7%",
+                "borderRight": "1px solid #36515e"
+              },
+              "mobile": {
+                "padding": "70px 6% 54px",
+                "borderRight": "none"
+              }
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "hero-kicker",
+                "type": "text",
+                "name": "hero-kicker",
+                "content": {
+                  "text": "// ESTUDIO CREATIVO DIGITAL · EN LÍNEA"
+                },
+                "styles": {
+                  "base": {
+                    "fontFamily": "Consolas, \"Courier New\", monospace",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "letterSpacing": "0.14em",
+                    "textTransform": "uppercase",
+                    "color": "#58e8ef",
+                    "margin": "0"
+                  },
+                  "mobile": {}
+                },
+                "animation": null,
+                "children": []
+              },
+              {
+                "id": "hero-title",
+                "type": "heading",
+                "name": "hero-title",
+                "content": {
+                  "text": "Diseño digital con energía propia",
+                  "level": 1
+                },
+                "styles": {
+                  "base": {
+                    "fontFamily": "\"Arial Narrow\", \"Segoe UI\", Arial, sans-serif",
+                    "fontSize": "clamp(60px, 6.5vw, 112px)",
+                    "fontWeight": "900",
+                    "lineHeight": "0.91",
+                    "letterSpacing": "-0.065em",
+                    "textTransform": "uppercase",
+                    "margin": "0",
+                    "maxWidth": "750px"
+                  },
+                  "mobile": {
+                    "fontSize": "clamp(48px, 14vw, 72px)",
+                    "lineHeight": "0.94"
+                  }
+                },
+                "animation": {
+                  "appear": {
+                    "effect": "up",
+                    "trigger": "load",
+                    "distance": 24,
+                    "duration": 0.7
+                  }
+                },
+                "children": []
+              },
+              {
+                "id": "hero-intro",
+                "type": "text",
+                "name": "hero-intro",
+                "content": {
+                  "text": "Diseñamos y construimos experiencias digitales que convierten ideas en sitios, productos e interacciones."
+                },
+                "styles": {
+                  "base": {
+                    "fontSize": "20px",
+                    "lineHeight": "1.55",
+                    "maxWidth": "560px",
+                    "color": "#a4b9c2",
+                    "margin": "0"
+                  },
+                  "mobile": {
+                    "fontSize": "17px"
+                  }
+                },
+                "animation": null,
+                "children": []
+              },
+              {
+                "id": "hero-ctas",
+                "type": "container",
+                "name": "hero-ctas",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "gap": "12px",
+                    "flexWrap": "wrap",
+                    "marginTop": "16px"
+                  },
+                  "mobile": {
+                    "flexDirection": "column",
+                    "width": "100%"
+                  }
+                },
+                "animation": null,
+                "children": [
+                  {
+                    "id": "hero-primary",
+                    "type": "button",
+                    "name": "hero-primary",
+                    "content": {
+                      "text": "Hablemos de tu proyecto →",
+                      "href": "#contacto"
+                    },
+                    "styles": {
+                      "base": {
+                        "background": "#d8ff49",
+                        "color": "#071018",
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontWeight": "700",
+                        "fontSize": "14px",
+                        "padding": "18px 24px",
+                        "textDecoration": "none",
+                        "border": "1px solid #d8ff49",
+                        "minHeight": "52px",
+                        "boxSizing": "border-box"
+                      },
+                      "mobile": {
+                        "width": "100%",
+                        "textAlign": "center"
+                      }
+                    },
+                    "animation": {
+                      "hover": {
+                        "effect": "tint",
+                        "color": "#58e8ef"
+                      },
+                      "focus": {
+                        "effect": "ring",
+                        "color": "#d8ff49"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "id": "hero-secondary",
+                    "type": "button",
+                    "name": "hero-secondary",
+                    "content": {
+                      "text": "Explora los servicios →",
+                      "href": "#servicios"
+                    },
+                    "styles": {
+                      "base": {
+                        "background": "transparent",
+                        "color": "#f3f8f7",
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontWeight": "700",
+                        "fontSize": "14px",
+                        "padding": "18px 24px",
+                        "textDecoration": "none",
+                        "border": "1px solid #36515e",
+                        "minHeight": "52px",
+                        "boxSizing": "border-box"
+                      },
+                      "mobile": {
+                        "width": "100%",
+                        "textAlign": "center"
+                      }
+                    },
+                    "animation": {
+                      "hover": {
+                        "effect": "tint",
+                        "color": "#58e8ef"
+                      },
+                      "focus": {
+                        "effect": "ring",
+                        "color": "#d8ff49"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hero-visual",
+            "type": "container",
+            "name": "hero-visual",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "space-between",
+                "padding": "24px",
+                "background": "#0c1522",
+                "overflow": "hidden"
+              },
+              "mobile": {
+                "minHeight": "410px",
+                "padding": "16px"
+              }
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "visual-top",
+                "type": "container",
+                "name": "visual-top",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "justifyContent": "space-between",
+                    "gap": "8px"
+                  },
+                  "mobile": {}
+                },
+                "animation": null,
+                "children": [
+                  {
+                    "id": "visual-index",
+                    "type": "text",
+                    "name": "visual-index",
+                    "content": {
+                      "text": "FIG. 01 / VOLT SYSTEM"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "11px",
+                        "letterSpacing": "0.12em",
+                        "color": "#58e8ef",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "visual-status",
+                    "type": "text",
+                    "name": "visual-status",
+                    "content": {
+                      "text": "● ENERGÍA ACTIVA"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "11px",
+                        "letterSpacing": "0.12em",
+                        "color": "#d8ff49",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "volt-art",
+                "type": "image",
+                "name": "Campo de energía VOLT",
+                "content": {
+                  "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20640%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%231be0e8%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%22.53%22%20stop-color%3D%22%23165c75%22%20stop-opacity%3D%22.14%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23070b14%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23d8ff49%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%234ce4f0%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23824fed%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22640%22%20fill%3D%22%2308111c%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22640%22%20fill%3D%22url(%23g)%22%2F%3E%3Cg%20opacity%3D%22.22%22%20stroke%3D%22%2362c6d5%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M0%2080h640M0%20160h640M0%20240h640M0%20320h640M0%20400h640M0%20480h640M0%20560h640M80%200v640M160%200v640M240%200v640M320%200v640M400%200v640M480%200v640M560%200v640%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23l)%22%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22320%22%20r%3D%22230%22%20stroke-width%3D%222%22%20opacity%3D%22.45%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22320%22%20r%3D%22187%22%20stroke-width%3D%226%22%20stroke-dasharray%3D%2290%2012%209%2018%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22320%22%20r%3D%22143%22%20stroke-width%3D%222%22%20opacity%3D%22.7%22%2F%3E%3Cpath%20d%3D%22M320%2086%20505%20320%20320%20554%20135%20320Z%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M90%20320h460M320%2090v460%22%20stroke-width%3D%222%22%20opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M170%20320c80-190%20220-190%20300%200-80%20190-220%20190-300%200Z%22%20stroke-width%3D%229%22%2F%3E%3Cpath%20d%3D%22M320%20170c190%2080%20190%20220%200%20300-190-80-190-220%200-300Z%22%20stroke-width%3D%223%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22320%22%20r%3D%2249%22%20fill%3D%22%23d8ff49%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22320%22%20r%3D%2222%22%20fill%3D%22%2308111c%22%2F%3E%3Cg%20fill%3D%22%23d8ff49%22%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%2286%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%22554%22%20cy%3D%22320%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22554%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%22320%22%20r%3D%227%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M24%2024h84M24%2024v84M616%2024h-84M616%2024v84M24%20616h84M24%20616v-84M616%20616h-84M616%20616v-84%22%20stroke%3D%22%23d8ff49%22%20stroke-width%3D%224%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+                  "alt": "Ilustración abstracta de un núcleo luminoso rodeado de órbitas y una cuadrícula tecnológica."
+                },
+                "styles": {
+                  "base": {
+                    "width": "100%",
+                    "maxWidth": "620px",
+                    "aspectRatio": "1 / 1",
+                    "objectFit": "contain",
+                    "alignSelf": "center"
+                  },
+                  "mobile": {
+                    "maxWidth": "360px"
+                  }
+                },
+                "animation": null,
+                "children": []
+              },
+              {
+                "id": "visual-foot",
+                "type": "text",
+                "name": "visual-foot",
+                "content": {
+                  "text": "IDEA → FORMA → IMPACTO"
+                },
+                "styles": {
+                  "base": {
+                    "fontFamily": "Consolas, \"Courier New\", monospace",
+                    "fontSize": "11px",
+                    "letterSpacing": "0.18em",
+                    "color": "#a4b9c2",
+                    "margin": "0"
+                  },
+                  "mobile": {}
+                },
+                "animation": null,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ticker",
+        "type": "section",
+        "name": "ticker",
+        "content": {},
+        "styles": {
+          "base": {
+            "display": "flex",
+            "justifyContent": "space-between",
+            "gap": "24px",
+            "padding": "18px 5%",
+            "background": "#d8ff49",
+            "color": "#071018",
+            "borderTop": "1px solid #d8ff49",
+            "borderBottom": "1px solid #d8ff49"
+          },
+          "mobile": {
+            "flexWrap": "wrap",
+            "gap": "8px"
+          }
+        },
+        "animation": null,
+        "children": [
+          {
+            "id": "ticker-a",
+            "type": "text",
+            "name": "ticker-a",
+            "content": {
+              "text": "ESTRATEGIA + DISEÑO + CÓDIGO"
+            },
+            "styles": {
+              "base": {
+                "fontFamily": "Consolas, \"Courier New\", monospace",
+                "fontSize": "12px",
+                "fontWeight": "700",
+                "letterSpacing": "0.12em",
+                "margin": "0"
+              },
+              "mobile": {}
+            },
+            "animation": null,
+            "children": []
+          },
+          {
+            "id": "ticker-b",
+            "type": "text",
+            "name": "ticker-b",
+            "content": {
+              "text": "PROYECTOS DIGITALES EN MOVIMIENTO ↗"
+            },
+            "styles": {
+              "base": {
+                "fontFamily": "Consolas, \"Courier New\", monospace",
+                "fontSize": "12px",
+                "fontWeight": "700",
+                "letterSpacing": "0.12em",
+                "margin": "0"
+              },
+              "mobile": {}
+            },
+            "animation": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "type": "section",
+        "name": "services",
+        "content": {
+          "anchor": "servicios"
+        },
+        "styles": {
+          "base": {
+            "padding": "110px 5% 120px",
+            "background": "#070b14"
+          },
+          "mobile": {
+            "padding": "72px 5%"
+          }
+        },
+        "animation": null,
+        "children": [
+          {
+            "id": "services-heading",
+            "type": "container",
+            "name": "services-heading",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "flex",
+                "justifyContent": "space-between",
+                "alignItems": "end",
+                "gap": "24px",
+                "marginBottom": "52px"
+              },
+              "mobile": {
+                "flexDirection": "column",
+                "alignItems": "flex-start",
+                "marginBottom": "28px"
+              }
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "services-heading-left",
+                "type": "container",
+                "name": "services-heading-left",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "18px"
+                  },
+                  "mobile": {}
+                },
+                "animation": null,
+                "children": [
+                  {
+                    "id": "services-kicker",
+                    "type": "text",
+                    "name": "services-kicker",
+                    "content": {
+                      "text": "01 / LO QUE HACEMOS"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "letterSpacing": "0.14em",
+                        "textTransform": "uppercase",
+                        "color": "#58e8ef",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "services-title",
+                    "type": "heading",
+                    "name": "services-title",
+                    "content": {
+                      "text": "Servicios",
+                      "level": 2
+                    },
+                    "styles": {
+                      "base": {
+                        "fontSize": "clamp(48px, 6vw, 88px)",
+                        "fontWeight": "900",
+                        "letterSpacing": "-0.055em",
+                        "lineHeight": "0.96",
+                        "textTransform": "uppercase",
+                        "margin": "0"
+                      },
+                      "mobile": {
+                        "fontSize": "52px"
+                      }
+                    },
+                    "animation": null,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "services-aside",
+                "type": "text",
+                "name": "services-aside",
+                "content": {
+                  "text": "Tres disciplinas. Una misma corriente creativa."
+                },
+                "styles": {
+                  "base": {
+                    "fontSize": "17px",
+                    "color": "#a4b9c2",
+                    "maxWidth": "260px",
+                    "lineHeight": "1.4",
+                    "margin": "0"
+                  },
+                  "mobile": {}
+                },
+                "animation": null,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "services-grid",
+            "type": "container",
+            "name": "services-grid",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "grid",
+                "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+                "gap": "12px"
+              },
+              "mobile": {
+                "gridTemplateColumns": "1fr"
+              }
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "service-01",
+                "type": "container",
+                "name": "service-01",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "justifyContent": "space-between",
+                    "minHeight": "330px",
+                    "padding": "28px",
+                    "background": "#111827",
+                    "border": "1px solid #36515e",
+                    "boxSizing": "border-box"
+                  },
+                  "mobile": {
+                    "minHeight": "270px",
+                    "padding": "24px"
+                  }
+                },
+                "animation": {
+                  "hover": {
+                    "effect": "glow",
+                    "color": "#58e8ef"
+                  }
+                },
+                "children": [
+                  {
+                    "id": "service-no-01",
+                    "type": "text",
+                    "name": "service-no-01",
+                    "content": {
+                      "text": "01 / VOLT"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "12px",
+                        "letterSpacing": "0.14em",
+                        "color": "#d8ff49",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "service-content-01",
+                    "type": "container",
+                    "name": "service-content-01",
+                    "content": {},
+                    "styles": {
+                      "base": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "gap": "20px"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": [
+                      {
+                        "id": "service-title-01",
+                        "type": "heading",
+                        "name": "service-title-01",
+                        "content": {
+                          "text": "Diseño digital",
+                          "level": 3
+                        },
+                        "styles": {
+                          "base": {
+                            "fontSize": "clamp(26px, 2.5vw, 38px)",
+                            "fontWeight": "800",
+                            "letterSpacing": "-0.04em",
+                            "lineHeight": "1.05",
+                            "margin": "0"
+                          },
+                          "mobile": {
+                            "fontSize": "31px"
+                          }
+                        },
+                        "animation": null,
+                        "children": []
+                      },
+                      {
+                        "id": "service-desc-01",
+                        "type": "text",
+                        "name": "service-desc-01",
+                        "content": {
+                          "text": "Identidad visual e interfaces que dan forma a tu idea."
+                        },
+                        "styles": {
+                          "base": {
+                            "fontSize": "16px",
+                            "lineHeight": "1.55",
+                            "color": "#a4b9c2",
+                            "margin": "0"
+                          },
+                          "mobile": {}
+                        },
+                        "animation": null,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "service-02",
+                "type": "container",
+                "name": "service-02",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "justifyContent": "space-between",
+                    "minHeight": "330px",
+                    "padding": "28px",
+                    "background": "#111827",
+                    "border": "1px solid #36515e",
+                    "boxSizing": "border-box"
+                  },
+                  "mobile": {
+                    "minHeight": "270px",
+                    "padding": "24px"
+                  }
+                },
+                "animation": {
+                  "hover": {
+                    "effect": "glow",
+                    "color": "#58e8ef"
+                  }
+                },
+                "children": [
+                  {
+                    "id": "service-no-02",
+                    "type": "text",
+                    "name": "service-no-02",
+                    "content": {
+                      "text": "02 / VOLT"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "12px",
+                        "letterSpacing": "0.14em",
+                        "color": "#d8ff49",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "service-content-02",
+                    "type": "container",
+                    "name": "service-content-02",
+                    "content": {},
+                    "styles": {
+                      "base": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "gap": "20px"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": [
+                      {
+                        "id": "service-title-02",
+                        "type": "heading",
+                        "name": "service-title-02",
+                        "content": {
+                          "text": "Desarrollo web",
+                          "level": 3
+                        },
+                        "styles": {
+                          "base": {
+                            "fontSize": "clamp(26px, 2.5vw, 38px)",
+                            "fontWeight": "800",
+                            "letterSpacing": "-0.04em",
+                            "lineHeight": "1.05",
+                            "margin": "0"
+                          },
+                          "mobile": {
+                            "fontSize": "31px"
+                          }
+                        },
+                        "animation": null,
+                        "children": []
+                      },
+                      {
+                        "id": "service-desc-02",
+                        "type": "text",
+                        "name": "service-desc-02",
+                        "content": {
+                          "text": "Sitios rápidos, accesibles y fáciles de mantener."
+                        },
+                        "styles": {
+                          "base": {
+                            "fontSize": "16px",
+                            "lineHeight": "1.55",
+                            "color": "#a4b9c2",
+                            "margin": "0"
+                          },
+                          "mobile": {}
+                        },
+                        "animation": null,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "service-03",
+                "type": "container",
+                "name": "service-03",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "justifyContent": "space-between",
+                    "minHeight": "330px",
+                    "padding": "28px",
+                    "background": "#111827",
+                    "border": "1px solid #36515e",
+                    "boxSizing": "border-box"
+                  },
+                  "mobile": {
+                    "minHeight": "270px",
+                    "padding": "24px"
+                  }
+                },
+                "animation": {
+                  "hover": {
+                    "effect": "glow",
+                    "color": "#58e8ef"
+                  }
+                },
+                "children": [
+                  {
+                    "id": "service-no-03",
+                    "type": "text",
+                    "name": "service-no-03",
+                    "content": {
+                      "text": "03 / VOLT"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "12px",
+                        "letterSpacing": "0.14em",
+                        "color": "#d8ff49",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "service-content-03",
+                    "type": "container",
+                    "name": "service-content-03",
+                    "content": {},
+                    "styles": {
+                      "base": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "gap": "20px"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": [
+                      {
+                        "id": "service-title-03",
+                        "type": "heading",
+                        "name": "service-title-03",
+                        "content": {
+                          "text": "Experiencias interactivas",
+                          "level": 3
+                        },
+                        "styles": {
+                          "base": {
+                            "fontSize": "clamp(26px, 2.5vw, 38px)",
+                            "fontWeight": "800",
+                            "letterSpacing": "-0.04em",
+                            "lineHeight": "1.05",
+                            "margin": "0"
+                          },
+                          "mobile": {
+                            "fontSize": "31px"
+                          }
+                        },
+                        "animation": null,
+                        "children": []
+                      },
+                      {
+                        "id": "service-desc-03",
+                        "type": "text",
+                        "name": "service-desc-03",
+                        "content": {
+                          "text": "Movimiento e interacción con una intención clara."
+                        },
+                        "styles": {
+                          "base": {
+                            "fontSize": "16px",
+                            "lineHeight": "1.55",
+                            "color": "#a4b9c2",
+                            "margin": "0"
+                          },
+                          "mobile": {}
+                        },
+                        "animation": null,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "process",
+        "type": "section",
+        "name": "process",
+        "content": {},
+        "styles": {
+          "base": {
+            "padding": "100px 5% 110px",
+            "background": "#0c1522",
+            "borderTop": "1px solid #36515e"
+          },
+          "mobile": {
+            "padding": "70px 5%"
+          }
+        },
+        "animation": null,
+        "children": [
+          {
+            "id": "process-kicker",
+            "type": "text",
+            "name": "process-kicker",
+            "content": {
+              "text": "02 / CÓMO AVANZAMOS"
+            },
+            "styles": {
+              "base": {
+                "fontFamily": "Consolas, \"Courier New\", monospace",
+                "fontSize": "12px",
+                "fontWeight": "700",
+                "letterSpacing": "0.14em",
+                "textTransform": "uppercase",
+                "color": "#58e8ef",
+                "margin": "0"
+              },
+              "mobile": {}
+            },
+            "animation": null,
+            "children": []
+          },
+          {
+            "id": "process-title",
+            "type": "heading",
+            "name": "process-title",
+            "content": {
+              "text": "Del impulso al lanzamiento.",
+              "level": 2
+            },
+            "styles": {
+              "base": {
+                "fontSize": "clamp(44px, 5.5vw, 78px)",
+                "fontWeight": "900",
+                "letterSpacing": "-0.05em",
+                "lineHeight": "1",
+                "maxWidth": "880px",
+                "margin": "22px 0 56px",
+                "textTransform": "uppercase"
+              },
+              "mobile": {
+                "fontSize": "43px",
+                "margin": "18px 0 32px"
+              }
+            },
+            "animation": null,
+            "children": []
+          },
+          {
+            "id": "process-grid",
+            "type": "container",
+            "name": "process-grid",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "grid",
+                "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+                "gap": "0",
+                "borderTop": "1px solid #36515e"
+              },
+              "mobile": {
+                "gridTemplateColumns": "1fr"
+              }
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "process-01",
+                "type": "container",
+                "name": "process-01",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "22px",
+                    "padding": "28px 28px 8px 0",
+                    "borderBottom": "1px solid #36515e"
+                  },
+                  "mobile": {
+                    "padding": "26px 0"
+                  }
+                },
+                "animation": null,
+                "children": [
+                  {
+                    "id": "process-no-01",
+                    "type": "text",
+                    "name": "process-no-01",
+                    "content": {
+                      "text": "[ 01 ]"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "13px",
+                        "color": "#58e8ef",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "process-name-01",
+                    "type": "heading",
+                    "name": "process-name-01",
+                    "content": {
+                      "text": "Entender",
+                      "level": 3
+                    },
+                    "styles": {
+                      "base": {
+                        "fontSize": "30px",
+                        "fontWeight": "800",
+                        "letterSpacing": "-0.035em",
+                        "margin": "0"
+                      },
+                      "mobile": {
+                        "fontSize": "28px"
+                      }
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "process-desc-01",
+                    "type": "text",
+                    "name": "process-desc-01",
+                    "content": {
+                      "text": "Alineamos el objetivo, la audiencia y el alcance."
+                    },
+                    "styles": {
+                      "base": {
+                        "fontSize": "16px",
+                        "lineHeight": "1.6",
+                        "color": "#a4b9c2",
+                        "margin": "0",
+                        "maxWidth": "340px"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "process-02",
+                "type": "container",
+                "name": "process-02",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "22px",
+                    "padding": "28px 28px 8px 0",
+                    "borderBottom": "1px solid #36515e"
+                  },
+                  "mobile": {
+                    "padding": "26px 0"
+                  }
+                },
+                "animation": null,
+                "children": [
+                  {
+                    "id": "process-no-02",
+                    "type": "text",
+                    "name": "process-no-02",
+                    "content": {
+                      "text": "[ 02 ]"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "13px",
+                        "color": "#58e8ef",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "process-name-02",
+                    "type": "heading",
+                    "name": "process-name-02",
+                    "content": {
+                      "text": "Diseñar",
+                      "level": 3
+                    },
+                    "styles": {
+                      "base": {
+                        "fontSize": "30px",
+                        "fontWeight": "800",
+                        "letterSpacing": "-0.035em",
+                        "margin": "0"
+                      },
+                      "mobile": {
+                        "fontSize": "28px"
+                      }
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "process-desc-02",
+                    "type": "text",
+                    "name": "process-desc-02",
+                    "content": {
+                      "text": "Damos forma a la experiencia y probamos las decisiones clave."
+                    },
+                    "styles": {
+                      "base": {
+                        "fontSize": "16px",
+                        "lineHeight": "1.6",
+                        "color": "#a4b9c2",
+                        "margin": "0",
+                        "maxWidth": "340px"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "process-03",
+                "type": "container",
+                "name": "process-03",
+                "content": {},
+                "styles": {
+                  "base": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "22px",
+                    "padding": "28px 28px 8px 0",
+                    "borderBottom": "1px solid #36515e"
+                  },
+                  "mobile": {
+                    "padding": "26px 0"
+                  }
+                },
+                "animation": null,
+                "children": [
+                  {
+                    "id": "process-no-03",
+                    "type": "text",
+                    "name": "process-no-03",
+                    "content": {
+                      "text": "[ 03 ]"
+                    },
+                    "styles": {
+                      "base": {
+                        "fontFamily": "Consolas, \"Courier New\", monospace",
+                        "fontSize": "13px",
+                        "color": "#58e8ef",
+                        "margin": "0"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "process-name-03",
+                    "type": "heading",
+                    "name": "process-name-03",
+                    "content": {
+                      "text": "Construir",
+                      "level": 3
+                    },
+                    "styles": {
+                      "base": {
+                        "fontSize": "30px",
+                        "fontWeight": "800",
+                        "letterSpacing": "-0.035em",
+                        "margin": "0"
+                      },
+                      "mobile": {
+                        "fontSize": "28px"
+                      }
+                    },
+                    "animation": null,
+                    "children": []
+                  },
+                  {
+                    "id": "process-desc-03",
+                    "type": "text",
+                    "name": "process-desc-03",
+                    "content": {
+                      "text": "Llevamos el diseño a la web y revisamos el resultado en dispositivos reales."
+                    },
+                    "styles": {
+                      "base": {
+                        "fontSize": "16px",
+                        "lineHeight": "1.6",
+                        "color": "#a4b9c2",
+                        "margin": "0",
+                        "maxWidth": "340px"
+                      },
+                      "mobile": {}
+                    },
+                    "animation": null,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "type": "section",
+        "name": "contact",
+        "content": {
+          "anchor": "contacto"
+        },
+        "styles": {
+          "base": {
+            "display": "grid",
+            "gridTemplateColumns": "minmax(0, 1fr) minmax(0, 1fr)",
+            "gap": "40px",
+            "alignItems": "end",
+            "padding": "110px 5%",
+            "background": "#d8ff49",
+            "color": "#071018"
+          },
+          "mobile": {
+            "gridTemplateColumns": "1fr",
+            "padding": "76px 5%",
+            "gap": "36px"
+          }
+        },
+        "animation": null,
+        "children": [
+          {
+            "id": "contact-left",
+            "type": "container",
+            "name": "contact-left",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "22px"
+              },
+              "mobile": {}
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "contact-kicker",
+                "type": "text",
+                "name": "contact-kicker",
+                "content": {
+                  "text": "03 / TU SIGUIENTE MOVIMIENTO"
+                },
+                "styles": {
+                  "base": {
+                    "fontFamily": "Consolas, \"Courier New\", monospace",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "letterSpacing": "0.14em",
+                    "margin": "0"
+                  },
+                  "mobile": {}
+                },
+                "animation": null,
+                "children": []
+              },
+              {
+                "id": "contact-title",
+                "type": "heading",
+                "name": "contact-title",
+                "content": {
+                  "text": "¿Qué quieres poner en marcha?",
+                  "level": 2
+                },
+                "styles": {
+                  "base": {
+                    "fontSize": "clamp(54px, 6vw, 90px)",
+                    "fontWeight": "900",
+                    "lineHeight": "0.98",
+                    "letterSpacing": "-0.065em",
+                    "textTransform": "uppercase",
+                    "margin": "0"
+                  },
+                  "mobile": {
+                    "fontSize": "50px"
+                  }
+                },
+                "animation": null,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "contact-right",
+            "type": "container",
+            "name": "contact-right",
+            "content": {},
+            "styles": {
+              "base": {
+                "display": "flex",
+                "flexDirection": "column",
+                "alignItems": "flex-start",
+                "gap": "26px",
+                "paddingBottom": "10px"
+              },
+              "mobile": {}
+            },
+            "animation": null,
+            "children": [
+              {
+                "id": "contact-line",
+                "type": "text",
+                "name": "contact-line",
+                "content": {
+                  "text": "La próxima gran idea empieza con una conversación."
+                },
+                "styles": {
+                  "base": {
+                    "fontSize": "20px",
+                    "lineHeight": "1.45",
+                    "maxWidth": "400px",
+                    "margin": "0"
+                  },
+                  "mobile": {}
+                },
+                "animation": null,
+                "children": []
+              },
+              {
+                "id": "contact-mail",
+                "type": "button",
+                "name": "contact-mail",
+                "content": {
+                  "text": "Escribe a VOLT →",
+                  "href": "mailto:hola@volt.example"
+                },
+                "styles": {
+                  "base": {
+                    "display": "inline-block",
+                    "background": "#071018",
+                    "color": "#d8ff49",
+                    "border": "1px solid #071018",
+                    "fontFamily": "Consolas, \"Courier New\", monospace",
+                    "fontSize": "16px",
+                    "fontWeight": "700",
+                    "textDecoration": "none",
+                    "padding": "22px 28px",
+                    "minHeight": "60px",
+                    "boxSizing": "border-box"
+                  },
+                  "mobile": {
+                    "width": "100%",
+                    "textAlign": "center"
+                  }
+                },
+                "animation": {
+                  "hover": {
+                    "effect": "tint",
+                    "color": "#58e8ef"
+                  },
+                  "focus": {
+                    "effect": "ring",
+                    "color": "#d8ff49"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "footer",
+        "type": "section",
+        "name": "footer",
+        "content": {},
+        "styles": {
+          "base": {
+            "display": "flex",
+            "justifyContent": "space-between",
+            "alignItems": "center",
+            "gap": "20px",
+            "padding": "28px 5%",
+            "background": "#070b14",
+            "color": "#a4b9c2"
+          },
+          "mobile": {
+            "flexDirection": "column",
+            "alignItems": "flex-start"
+          }
+        },
+        "animation": null,
+        "children": [
+          {
+            "id": "footer-brand",
+            "type": "text",
+            "name": "footer-brand",
+            "content": {
+              "text": "VOLT — Creative Digital Studio"
+            },
+            "styles": {
+              "base": {
+                "fontFamily": "Consolas, \"Courier New\", monospace",
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "letterSpacing": "0.08em",
+                "color": "#f3f8f7",
+                "margin": "0"
+              },
+              "mobile": {}
+            },
+            "animation": null,
+            "children": []
+          },
+          {
+            "id": "footer-end",
+            "type": "text",
+            "name": "footer-end",
+            "content": {
+              "text": "HECHO PARA ENCENDER IDEAS ↗"
+            },
+            "styles": {
+              "base": {
+                "fontFamily": "Consolas, \"Courier New\", monospace",
+                "fontSize": "11px",
+                "letterSpacing": "0.14em",
+                "margin": "0"
+              },
+              "mobile": {}
+            },
+            "animation": null,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

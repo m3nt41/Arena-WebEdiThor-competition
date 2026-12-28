@@ -1,0 +1,26 @@
+# Datos de las competiciones reales y evaluaciones locales
+/competition/
+/evaluacion*.json
+/page.json
+/runs/
+/entries/
+*.log
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+node_modules/
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Interfaz y recursos locales del editor ajenos a la CLI de la Arena
+/vendor/webedithor/src/core/masa.js
+/vendor/webedithor/src/main.js
+/vendor/webedithor/src/ui/
+/vendor/webedithor/src/styles/
+/vendor/webedithor/src/plantillas/
