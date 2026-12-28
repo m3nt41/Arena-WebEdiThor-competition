@@ -92,3 +92,7 @@ node --test test/control.test.mjs test/director.test.mjs test/integration.test.m
 ```
 
 Las pruebas DEMO usan eventos simulados y una competición temporal con la CLI local. No necesitan agentes ni modifican resultados reales.
+
+## Licencia
+
+WebEdiThor ARENA se distribuye bajo la [licencia MIT](LICENSE). WebEdiThor e Instrument Serif conservan sus respectivas licencias.
